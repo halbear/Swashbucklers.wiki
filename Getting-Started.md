@@ -35,8 +35,16 @@
 ## The Cutter
 ***
 
-<img src="https://github.com/halbear/Swashbucklers/blob/main/cutter-swashbucklers.png" alt="Raft" width="800"/>
+<img src="https://github.com/halbear/Swashbucklers/blob/main/cutter-swashbucklers.png" alt="cutter" width="800"/>
 
 ### Like the raft, the cutter is slow and has a ton of inventory over double the rafts capacity in-fact, but unlike the raft and swashbucklers this class of ship is tanky, being able to tank multiple cannonballs and then breaking into a damaged state, upon getting damaged it will drop all its items in storage though, it also can no longer turn. The damaged cutter can be repaired with a Spanner.
 ### The Cutter is a great way to transport a lot of goods over a very long distance as it is also relatively fast, and has a great defence having over 100 total Health! however the base cutter does not boast impressive offensive capabilities as it is unarmed, it is purely a merchant ship
+
+## The Weaponised Cutter
+***
+
+<img src="https://github.com/halbear/Swashbucklers/blob/main/war-cutter-swashbucklers.png" alt="weaponised cutter" width="800"/>
+
+### The Weaponised Cutter is an intimidating war ship, it boasts the impressive inventory of the Cutter mixed with the cannon from the upgraded swashbuckler, it is a swift ship sharing the same speed as the Cutter and while it has side cannons modelled, they currently do not work in game, it is planned to be added in the future though
+### The Weaponised Cutter is perfect if your server has choppy waters! it has a great defence having more combined health that the normal Cutter while also being Weaponised! It will one shot the raft and 2 shot the swashbucklers, a ship fit for a pirate king!
 
