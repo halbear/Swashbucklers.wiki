@@ -1,4 +1,4 @@
-# Mechanics
+# Mechanics  [  Back to Index](https:  github.com halbear Swashbucklers wiki)
 ***
 ### The swashbucklers mod ID is "hpm" standing for "hals pirate mod", the original name of the mod, any commands that involve the ships will use "hpm" not "swashbucklers" unless referring to the "swashbuckler" ship in the mod
 ### While being a relatively basic mod, swashbuckler does have a variety of mechanics that might need some documentation, especially with the more server side features being added in the newer updates
