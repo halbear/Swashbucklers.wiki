@@ -12,10 +12,11 @@
 
 # Spanner tool
 ***
-<img src="https://github.com/halbear/Swashbucklers/blob/main/SpannerTool.png" alt="Spanner Tool" width="800"/>
+<img src="https://github.com/halbear/Swashbucklers/blob/main/SpannerTool.png" alt="Spanner Tool" width="400"/>
+
 ### The spanner is a tool in swashbucklers that enables the player to repair and pick up their existing ships, if a ship is in a damaged state the player can repair the ship by left clicking it with the spanner, however this will empty the inventory, if the ship is not damaged but hurt, left clicking with the spanner will heal to full Health rather than needing a healing potion
 ## Healing
-healing a boat is simple, by left clicking with a spanner it will heal the boat to max health while dealing 1 durability damage to the Spanner Item
+### healing a boat is simple, by left clicking with a spanner it will heal the boat to max health while dealing 1 durability damage to the Spanner Item
 ## Repairing
 ### You repair a ship by left clicking, or hitting, the damaged ship while holding a spanner in your primary slot, it will take 2 Durability to repair a broken ship, the spanner has 50 uses
 <img src="https://github.com/halbear/Swashbucklers/blob/main/ShipRepair.png" alt="Ship Repair" width="1400"/>
