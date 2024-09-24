@@ -48,3 +48,12 @@
 ### The Weaponised Cutter is an intimidating war ship, it boasts the impressive inventory of the Cutter mixed with the cannon from the upgraded swashbuckler, it is a swift ship sharing the same speed as the Cutter and while it has side cannons modelled, they currently do not work in game, it is planned to be added in the future though
 ### The Weaponised Cutter is perfect if your server has choppy waters! it has a great defence having more combined health that the normal Cutter while also being Weaponised! It will one shot the raft and 2 shot the swashbucklers, a ship fit for a pirate king!
 
+## The Corvette
+***
+
+<img src="https://github.com/halbear/Swashbucklers/blob/main/corvette-steamship-swashbucklers.png" alt="Not Yet Available in game" width="800"/>
+
+`The information stated here is as if the ship was complete, the corvette is incomplete and not yet available in survival, it lacks the features stated here and is summoned with the command "/summon hpm:corvette_steamship`
+### The Corvette is the largest ship in swashbucklers as it is an impressive 17 blocks long and 21 blocks tall! It is a merchant ship similar to the cutter and is therefore not weaponised, however it does have 3 Storage compartments and 3 player seats! the ship is the same speed as the normal swashbuckler and is the tankiest ship in the mod, it has 2 damage stages and a half sunken state before it fully sinks, that makes for a grand total of nearly 500 health! it is incredibly hard to defeat, but at the expense of weaponry.
+### The Corvette trumps every other ship in size and storage, however it is a steamship meaning it will need to be fuelled by coal
+
