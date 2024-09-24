@@ -26,7 +26,13 @@
 ### This is an upgraded swashbuckler, it has a better sail, storage and a cannon, it is the fastest boat in the mod thanks to its sharp design and small size, it can seat one and has a weapon that can be fired, it uses cannonballs that will be taken from the players inventory, it also requires a hand cannon in the crafting recipe which requires Deepslate.
 
 ## The Raft
+***
 
 <img src="https://github.com/halbear/Swashbucklers/blob/main/raft-swashbucklers.png" alt="Raft" width="800"/>
 
 ### The raft is a cheap, slow, but very useful ship, the raft has a large inventory at a cheap price, requiring 2 barrels, 6 logs and a mast, it is an efficient way to transport goods early game, especially if you have a lot of rivers and oceans between bases, the raft is also one of the weakest ships in the mod, sinking to one shot from a cannonball
+
+## The Cutter
+***
+
+
