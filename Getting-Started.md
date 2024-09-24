@@ -35,4 +35,8 @@
 ## The Cutter
 ***
 
+<img src="https://github.com/halbear/Swashbucklers/blob/main/cutter-swashbucklers.png" alt="Raft" width="800"/>
+
+### Like the raft, the cutter is slow and has a ton of inventory over double the rafts capacity in-fact, but unlike the raft and swashbucklers this class of ship is tanky, being able to tank multiple cannonballs and then breaking into a damaged state, upon getting damaged it will drop all its items in storage though, it also can no longer turn. The damaged cutter can be repaired with a Spanner.
+### The Cutter is a great way to transport a lot of goods over a very long distance as it is also relatively fast, and has a great defence having over 100 total Health! however the base cutter does not boast impressive offensive capabilities as it is unarmed, it is purely a merchant ship
 
