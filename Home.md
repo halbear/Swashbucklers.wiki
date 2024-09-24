@@ -4,10 +4,10 @@
 
 This is the official guide on how to use Swashbucklers!
 # Index
-## > Getting Started
-## > Crafting Recipes
-## > Ship Controls
-## > Mechanics
-## > Wrecks
-## > Enemy AI
-## > Multiplayer
+## > [Getting Started](https://github.com/halbear/Swashbucklers/wiki/Getting-Started)
+## > [Crafting Recipes](https://github.com/halbear/Swashbucklers/wiki/Crafting-Recipes)
+## > [Ship Controls](https://github.com/halbear/Swashbucklers/wiki/Ship-Controls)
+## > [Mechanics](https://github.com/halbear/Swashbucklers/wiki/Mechanics)
+## > [Wrecks](https://github.com/halbear/Swashbucklers/wiki/Wrecks)
+## > [Multiplayer](https://github.com/halbear/Swashbucklers/wiki/Multiplayer)
+## > [Enemy AI](https://github.com/halbear/Swashbucklers/wiki/Enemy-AI)
