@@ -10,10 +10,23 @@
 ### The ships are very simple in design and very simple in practice, the player can stand on the ships where the hitbox extends, it won't fully cover the ships deck however as entity hitboxes can only be cubes, this is why the corvette is still in development, its huge size makes it hard to create as it will need child entities to act as a hitbox but that has proven to be difficult.
 ### The ships are controlled with a basic WASD, and fit one player.
 
-## **Ship Specifics**
+# **Ship Specifics**
 
-### Swashbuckler
+## Swashbuckler
 ***
 <img src="https://github.com/halbear/Swashbucklers/blob/main/swashbuckler-swashbucklers.png" alt="swashbuckler" width="800"/>
 
-### The Swashbuckler is a very simple boat, requiring a small hull and mast for crafting, see the [Crafting Recipes](https://github.com/halbear/Swashbucklers/wiki/Crafting-Recipes) page for the recipes, it can seat one and has no weapons or unique ability, it has a small amount of health(will die to 1 or 2 cannon shots) and has a small inventory, it is the second fastest ship in the mod, with only the upgraded one beating it in speed
+### The Swashbuckler is a very simple boat, requiring a small hull and mast for crafting, see the [Crafting Recipes](https://github.com/halbear/Swashbucklers/wiki/Crafting-Recipes) page for the recipes, it can seat one and has no weapons or unique ability, it has a small amount of health(will die to 1 or 2 cannon shots), it is the second fastest ship in the mod, with only the upgraded one beating it in speed.
+
+## Upgraded Swashbuckler
+***
+
+<img src="https://github.com/halbear/Swashbucklers/blob/main/upgraded-swashbuckler-swashbucklers.png" alt="Upgraded swashbuckler" width="800"/>
+
+### This is an upgraded swashbuckler, it has a better sail, storage and a cannon, it is the fastest boat in the mod thanks to its sharp design and small size, it can seat one and has a weapon that can be fired, it uses cannonballs that will be taken from the players inventory, it also requires a hand cannon in the crafting recipe which requires Deepslate.
+
+## The Raft
+
+<img src="https://github.com/halbear/Swashbucklers/blob/main/raft-swashbucklers.png" alt="Raft" width="800"/>
+
+### The raft is a cheap, slow, but very useful ship, the raft has a large inventory at a cheap price, requiring 2 barrels, 6 logs and a mast, it is an efficient way to transport goods early game, especially if you have a lot of rivers and oceans between bases, the raft is also one of the weakest ships in the mod, sinking to one shot from a cannonball
