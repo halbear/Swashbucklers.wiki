@@ -12,9 +12,21 @@
 
 # Spanner tool
 ***
+<img src="https://github.com/halbear/Swashbucklers/blob/main/SpannerTool.png" alt="Spanner Tool" width="800"/>
 ### The spanner is a tool in swashbucklers that enables the player to repair and pick up their existing ships, if a ship is in a damaged state the player can repair the ship by left clicking it with the spanner, however this will empty the inventory, if the ship is not damaged but hurt, left clicking with the spanner will heal to full Health rather than needing a healing potion
+## Healing
+healing a boat is simple, by left clicking with a spanner it will heal the boat to max health while dealing 1 durability damage to the Spanner Item
+## Repairing
+### You repair a ship by left clicking, or hitting, the damaged ship while holding a spanner in your primary slot, it will take 2 Durability to repair a broken ship, the spanner has 50 uses
+<img src="https://github.com/halbear/Swashbucklers/blob/main/ShipRepair.png" alt="Ship Repair" width="1400"/>
+
+### In the image above the Cutter has been left clicked by the player holding a spanner
+## Picking Up a Ship
 ### You can pick up existing ships if they are fully repaired by shift + left clicking on the ship, it will empty the ships inventory and remove the entity, returning the item to the player
 ### `In versions before "Swashbucklers! V2.6.6" repairing and picking up any ships will remove any NBT data attached to that ship, such as nametags, potion effects and entity variables`
+<img src="https://github.com/halbear/Swashbucklers/blob/main/ShipPickup.png" alt="Ship Pickup" width="1400"/>
+
+### In the image above the Cutter has been SHIFT left clicked(left clicked while crouching) by the player holding a spanner
 
 # GameRules & Commands
 ***
