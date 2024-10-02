@@ -32,5 +32,6 @@
 # GameRules & Commands
 ***
 ### The gamerule "/shipspeed" is a serverside gamerule that controls the speed multiplier for the ship speed, by default the value is 100, for 100% throttle, changing the variable will change the max throttle for the entire server, "/shipspeed 60" will make the max speed 60% of the default speed
+<img src="https://github.com/halbear/Swashbucklers/blob/main/ShipSpeedGif.gif" alt="ship speed gif" width="800"/>
 
 ### ships can be summoned with the vanilla command "/summon" as they are entities, in versions below version 2.7, the only way to obtain the steamship is to do "/summon hpm:corvette_steamship" for example
