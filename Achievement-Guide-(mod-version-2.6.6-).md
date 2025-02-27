@@ -22,7 +22,7 @@ This achievement is the starter achievement everyone recieves when logging on fo
 ![](https://github.com/halbear/Swashbucklers/blob/main/Achievements/Swashbucklers.png)
 
 
-### **Well she ain't much**
+### **Well She Ain't Much**
 this is the achievement you get for sailing using the swashbuckler for the first time, this is not an achievement for crafting it, to get this you need to actually sit in the boat
 
 ![](https://github.com/halbear/Swashbucklers/blob/main/Achievements/WellSheAintMuch.png)
@@ -97,7 +97,7 @@ Use a cannon of any kind in the mod, that could be either firing a cannonball fr
 
 
 ### **Jack Sparrow Who?**
-Commandeer a pirate ship, this will not trigger by stealing a player placed ship, it has to be a naturally spawned pirate ship, it can be through repairing a natural pirate wreck and then sailing it, but to obtain the achievement the player needs to sail a **naturally spawn** and **not player placed** pirate ship
+Commandeer a pirate ship, this will not trigger by stealing a player placed ship, it has to be a naturally spawned pirate ship, it can be through repairing a natural pirate wreck and then sailing it, but to obtain the achievement the player needs to sail a **naturally spawned** and **not player placed** pirate ship
 
 ![](https://github.com/halbear/Swashbucklers/blob/main/Achievements/JackSparrowWho.png)
 
